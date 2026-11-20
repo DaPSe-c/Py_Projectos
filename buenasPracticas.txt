@@ -5,8 +5,11 @@ que fortalezcan y faciliten la programación tanto en el entorno individual como
 en el colabrativo. Algunas de dichas pautas son:
 
 1) escribe el código interno evitando carácteres especiales, espacios y acentos.
-2) apoyate del 'snake_case' para la declaración de funciones y variables
-3) escribe las constantes en mayusculas (para distinguirlas visualmente de las variables)
-4) usa nombres lo mas descriptivos para variables, funciones y archivos
-5) manten el código documentado (funcionamiento) y agrega observaciones y notas
-6) un IDE (entorno de desarrollo integrado) ya lo hace, pero respeta la sanrgía
+2) apoyate del 'snake_case' para la declaración de funciones y variables.
+3) escribe las constantes en mayusculas (para distinguirlas visualmente de las variables).
+4) usa nombres lo mas descriptivos para variables, funciones y archivos.
+5) manten el código documentado (funcionamiento) y agrega observaciones y notas.
+6) un IDE (entorno de desarrollo integrado) ya lo hace, pero respeta la sanrgía.
+7) separar bloques de código por saltos de linea.
+8) pensar que el código generado debe en su mayoria ser: reutilizable, escalable y mantenible.
+
