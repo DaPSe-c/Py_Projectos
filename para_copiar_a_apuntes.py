@@ -25,4 +25,20 @@
     #Las constantes se pueden modificar, pero no es una práctica recomendada, ya que se espera que no sea
     #necesario hacerlo.
 
+    #Un constructor es una función especial que se ejecuta automáticamente cuando se crea un objeto de una clase.
+    # Funciona como una declaración especial, que permite especificar el tipo de dato.
+
+
+    ================ #Clases de datos
+    Una clase en Python es una plantilla que define un tipo de dato predefinido o personalizado.  Los
+números (int, float y complex), los booleanos (bool), las cadenas de  texto  (str),  las  secuencias
+(list, tuple y range), los conjuntos (set y frozenset), los diccionarios (dict) y los bytes  (bytes,
+bytearray y memoryview) son ejemplos de clases predefinidas en Python.
+
+    Por otra parte, aunque los términos "objeto" e "instancia" suelen usarse de  manera  intercambiable,
+existe una distinción. Un "objeto" es una instancia específica de una clase  o  tipo,  mientras  que
+"instancia" se refiere al acto de crear ese objeto  concreto.  Por  ejemplo,  cuando  definimos  una
+lista, creamos un objeto de una clase específica, en este caso la clase (list), e instanciamos dicho
+objeto.
+
 '''
