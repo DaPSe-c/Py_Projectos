@@ -1,8 +1,9 @@
-Programar implica generar una conciencia sobre el proceso. Por ello programar,
-igual que cualquier otra habilidad, requiere de práctica y entrenamiento.
-Aún así no se basta solo con eso, por ello se busca implementar buenas prácticas
-que fortalezcan y faciliten la programación tanto en el entorno individual como 
-en el colabrativo. Algunas de dichas pautas son:
+Que pensabas, que hasta ahí se quedo? neeel
+Aquí van lo que a mi parecer son prácticas que ta favoreceran al programar en tu día a día, 
+pero que además coinciden en muchos casos con como los profesionales y experimentados ya 
+lo hacen, fortaleciendo y facilitando la programación tanto en el entorno individual como 
+en el colabrativo. 
+
 
 1) escribe el código interno evitando carácteres especiales, espacios y acentos.
 2) apoyate del 'snake_case' para la declaración de funciones y variables.

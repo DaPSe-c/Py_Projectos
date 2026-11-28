@@ -1,4 +1,4 @@
-#Definiciones
+#glosarioTerminos.py
 
 '''
     Variable: Contenedor de datos, con nombre y tipo de dato, que puede cambiar su valor a lo largo del tiempo.
