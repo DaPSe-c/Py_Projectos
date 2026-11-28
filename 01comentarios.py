@@ -22,24 +22,23 @@ idioma con sus propias reglas.
 
 Pero volviendo al tema: Un lenguaje p. (así lo voy a abreviar de ahora en adelante) tiene palabras o mejor
 dicho, 'comandos' que significan instrucciones para la computadora. Dentro de esas instrucciones estan los
-comandos: uns instrucción que dice: leeme pero no me ejecutes. 
+comentarios: una instrucción que dice 'leeme pero no me ejecutes'. 
 
 ¿Para qué quieres algo así? Precisamente para hacer lo que yo ahora estoy haciendo, hablar contigo sin que 
 el programa interfiera, pero más aterrizado es para hacer notas, borradores y 'comentarios', de ahí la palabra.
 
-Todo lo que has leído hasta el momento son comentarios, hasta el momento el programa no ha ejecutado nada, ¿vale?
+Todo lo que has leído hasta el momento son comentarios, por ahora el programa no ha ejecutado nada, ¿vale?
 
 Bueno, los comentarios los hay de 2 tipos:
-    Una sola línea
-    De multiples lineas
+    - Una sola línea
+    - De multiples líneas
 
-Habrás visto que al programar se tiene renglones o 'lineas', mientras más lineas, más largo es un programa.
+Habrás visto que al programar se tiene renglones o 'líneas', mientras más lineas, más largo es un programa.
 
 Si tu quieres hacer comentarios de una sola línea, perfecto para eso tienes el '#'.
 Numeral, almohadilla, gato, hashtag, etc. Como le digas no importa, importa su funcionamiento.
 En cuanto lo usas todo lo que esta a su derecha se vuelve no visible, por lo que no impota si lo 
-pones al principio o en medio. Vamos a ver un ejemplo
-
+pones al principio o en medio. Vamos a ver un ejemplo:
 '''
 
 #print("Holaaa") todo despues de '#' no se ejecuta 
