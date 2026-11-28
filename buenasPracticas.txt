@@ -1,16 +1,25 @@
-Que pensabas, que hasta ahí se quedo? neeel
+¿Qué pensabas, que hasta ahí se quedo? neeel.
+
 Aquí van lo que a mi parecer son prácticas que ta favoreceran al programar en tu día a día, 
 pero que además coinciden en muchos casos con como los profesionales y experimentados ya 
 lo hacen, fortaleciendo y facilitando la programación tanto en el entorno individual como 
 en el colabrativo. 
 
+1) Cuando escribes variables, funciones y archivos es importante que seas consistente, para ello tienes
+convenciones de nomenclatura como el 'snake_case', 'camelCase' y 'PascalCase'. Basta con apoyarte en uno
+y usarlo siempre al escribir. En mi caso uso camelCase para archivos, PascalCase para funciones o clases y 
+snake_case para variables. Todo está a tu elección pero recuerda ser congruente en lo que hagas.
 
-1) escribe el código interno evitando carácteres especiales, espacios y acentos.
-2) apoyate del 'snake_case' para la declaración de funciones y variables.
-3) escribe las constantes en mayusculas (para distinguirlas visualmente de las variables).
-4) usa nombres lo mas descriptivos para variables, funciones y archivos.
-5) manten el código documentado (funcionamiento) y agrega observaciones y notas.
-6) un IDE (entorno de desarrollo integrado) ya lo hace, pero respeta la sanrgía.
-7) separar bloques de código por saltos de linea.
-8) pensar que el código generado debe en su mayoria ser: reutilizable, escalable y mantenible.
+2) Programa lo más claro posible, es decir, se lo más específico al escribir y procura que sea entendible 
+incluso con la ausencia de comentarios. Ha de ser fácil de leer y de editar si es necesario.
+
+3) Unido a lo anterior manten tus proyectos y programas, ordenados y estructurados. Siempre es de ayuda agregar
+un archivo como 'index' o 'descripción' que sirva de guía para quien no conoce tu proyecto. También usa palabras 
+clave para nombrar archivos y carpetas.
+
+4) Procura no usar caracteres especiales, acentos y espacios en blanco, esto reduce errores de compatibilidad y compilación.
+
+5) Divide tu código en bloques por saltos de línea, además de mantener tu código comentado para señalar secciones y 
+agregar su funcionamiento. Que sea reutilizable y mantenible.
+
 
