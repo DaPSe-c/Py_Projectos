@@ -1,7 +1,49 @@
-#Ejercicios.py
+#Variables.py
 
-#Caso 1. Declaración, sentencia y tipado
-x = 10 #Declaración y sentencia de asignación
+#1. Introducción
+'''
+A lo largo de este proceso se hablará de aspectos como dato, información, almacenar y llamar; así como
+de otros términos que se discutirán y definirán llegado el momento. Así que tener paciencia al leerlo
+y de preferencia, apoyarse de otros recursos. Sin más vamoos :D
+'''
+
+#1. Definición
+'''
+Una variable, es la forma en que se conocen a todas las palabras que usas al programar, que guardan
+datos e información. En una analogía: es una caja en la cual metes y empaquetas datos, pueden ser diversos,
+de diferentes tipos y pueden tener solo un tipo de dato al mismo tiempo, por lo que para cambiar su contenido
+primero se debe vaciar para luego llenarse.
+
+En una definición formal: 
+
+Para conocer su contenido se usa 'print()' para mostrarlo en lo que se conoce como terminal. 
+Pero a veces el programador solo se centra en ver codigo y no lo que se imprime, por eso se recomienda que
+al declarar una variable seamos lo mas explicitos para que quien lea el código, pueda entenderlo sin ver todo el código.
+'''
+
+
+#2. Declaración, sentencia y tipado
+'''
+Declarar una variable es propiamente el hecho de introducir un simbolo o un nombre que no sea una
+palabra reservada y que además respete las normas de declaración de variables. 
+
+Ej: x, palabra, dias, afirmacion, variable1, etc.
+
+Declarar por si solo no significa nada hasta que se le asigna un valor, el proceso de asignación
+se hace solo usando el simbolo igual "=" seguido de la informació que se desea almacenar.
+
+Ej: 
+    x = 10
+    palabra = 'Hola'
+    dias = ['Lunes', 'Martes', 'Miercoles', 'Jueves', 'Viernes', 'Sabado', 'Domingo']
+    afirmacion = True
+    variable1 = x**2
+
+Veamos como sería:
+'''
+x = int() #Declaración de variable y de tipo de dato en una sola linea
+x = 25 #Asignación d eun valor/dato a la variable
+
 x = [10] #Tipado (la varaible cambia de tipo según su valor, no por su declaración)
 print(type(x)) #Salida: <class 'list'>
 

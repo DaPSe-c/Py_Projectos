@@ -30,4 +30,3 @@ print(f"\n {suma2}")
 #Multiplicación
 multiplicacion1 = entero1 * ((decimal1 + complejo1) / entero1)
 print(f"\n {multiplicacion1:.2f}")
-
